@@ -1,0 +1,139 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+    height: 100vh;
+    background-color: rgb(235, 228, 228);
+    flex-wrap: wrap;
+}
+.form-container{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+}
+.left-side{
+    width: 50%;
+}
+.left-side img{
+    width: 100%;
+    padding: 30px;
+    height: auto;
+}
+.right-side{
+    width: 50%;
+    padding: 40px;
+}
+.head h1{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.head p{
+    color: gray;
+    margin-bottom: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.box{
+   display: flex;
+   width: 100%;
+   align-items: center;
+   border: 1px solid #ccc;
+   padding: 15px ;
+   margin-bottom: 15px;
+   border-radius: 10px;
+   background-color: white;
+}
+.box span{
+    margin-right: 30px;
+}
+.box input{
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 16px;
+    
+}
+
+.right-side form .sub{
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 80px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    
+}
+.right-side form .can{
+    background-color: white;
+    color: rgb(48, 38, 38);
+    border: 1px solid rgb(39, 34, 34);
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 10px 80px;
+}
+.head{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight:200;
+    width: 100%;
+    order: -1;
+    padding-top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+button:hover{
+    background-color: #3988dd;
+}
+.btn{
+    display: flex;
+
+}
+.btn, .sub, .can{
+    flex: 1;
+    gap: 10px;
+    
+}
+
+@media(max-width: 867px){
+    .container{
+        width: 100%;
+        padding: 15px;
+    }
+    .form-container{
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+    }
+    .left-side , .right-side{
+        width: 100%;
+        padding: 15px;
+    }
+    .left-side img{
+        width: 100%;
+        height: auto;
+        padding: 0;
+    }
+    .right-side input{
+        width: 100%;
+    }
+    .btn{
+        flex-direction: column;
+    }
+
+}
+    
+    
